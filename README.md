@@ -269,17 +269,6 @@ npm test
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🆘 Support
-
-For support and questions:
-- Create an issue in the repository
-- Contact the development team
-- Check the documentation
-
 ## 🙏 Acknowledgments
 
 - React and Django communities
@@ -288,5 +277,3 @@ For support and questions:
 - Scikit-learn for machine learning capabilities
 
 ---
-
-**Note**: This application is designed for disaster response scenarios. Ensure proper testing and validation before using in critical emergency situations.
